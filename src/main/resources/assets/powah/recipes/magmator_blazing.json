@@ -1,0 +1,25 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "bbb",
+    "cdc",
+    "bfb"
+  ],
+  "key": {
+    "b": {
+      "item": "powah:crystal_blazing"
+    },
+    "c": {
+      "item": "powah:capacitor_blazing"
+    },
+    "d": {
+      "item": "powah:dielectric_casing"
+    },
+    "f": {
+      "item": "powah:magmator_hardened"
+    }
+  },
+  "result": {
+    "item": "powah:magmator_blazing"
+  }
+}

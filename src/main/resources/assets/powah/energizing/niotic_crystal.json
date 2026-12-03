@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "gemDiamond"
+    }
+  ],
+  "energy": 300000,
+  "result": {
+    "item": "powah:crystal_niotic"
+  }
+}

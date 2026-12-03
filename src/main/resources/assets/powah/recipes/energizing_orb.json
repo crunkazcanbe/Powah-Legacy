@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ggg",
+    "gcg",
+    "rrr"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:dielectric_casing"
+    },
+    "g": {
+      "type": "forge:ore_dict",
+      "ore": "blockGlass"
+    },
+    "r": {
+      "item": "powah:dielectric_rod_horizontal"
+    }
+  },
+  "result": {
+    "item": "powah:energizing_orb"
+  }
+}

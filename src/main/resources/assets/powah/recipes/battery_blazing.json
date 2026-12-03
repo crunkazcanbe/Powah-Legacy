@@ -1,0 +1,29 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "oko",
+    "iri",
+    "oco"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:battery_hardened"
+    },
+    "i": {
+      "item": "powah:capacitor_blazing"
+    },
+    "k": {
+      "item": "powah:crystal_blazing"
+    },
+    "o": {
+      "item": "powah:dielectric_paste"
+    },
+    "r": {
+      "type": "forge:ore_dict",
+      "ore": "blockRedstone"
+    }
+  },
+  "result": {
+    "item": "powah:battery_blazing"
+  }
+}

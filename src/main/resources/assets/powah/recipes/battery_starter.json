@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "oio",
+    "ici",
+    "oio"
+  ],
+  "key": {
+    "c": {
+      "type": "forge:ore_dict",
+      "ore": "blockRedstone"
+    },
+    "i": {
+      "item": "powah:capacitor_basic"
+    },
+    "o": {
+      "item": "powah:dielectric_paste"
+    }
+  },
+  "result": {
+    "item": "powah:battery_starter"
+  }
+}

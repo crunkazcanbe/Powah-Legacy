@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "rlr",
+    "lul",
+    "rlr"
+  ],
+  "key": {
+    "l": {
+      "item": "powah:capacitor_niotic"
+    },
+    "r": {
+      "item": "powah:reactor_blazing"
+    },
+    "u": {
+      "item": "powah:uraninite"
+    }
+  },
+  "result": {
+    "item": "powah:reactor_niotic",
+    "count": 4
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "powah:capacitor_basic"
+    }
+  ],
+  "result": {
+    "item": "powah:capacitor_basic_tiny",
+    "count": 2
+  }
+}

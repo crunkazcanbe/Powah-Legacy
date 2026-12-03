@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "rlr",
+    "lul",
+    "rlr"
+  ],
+  "key": {
+    "l": {
+      "item": "powah:capacitor_basic_large"
+    },
+    "r": {
+      "item": "powah:reactor_starter"
+    },
+    "u": {
+      "item": "powah:uraninite"
+    }
+  },
+  "result": {
+    "item": "powah:reactor_basic",
+    "count": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "built=false,core=false": {
+      "model": "powah:reactor_starter"
+    },
+    "built=false,core=true": {
+      "model": "powah:reactor_starter"
+    },
+    "built=true,core=false": {
+      "model": "powah:reactor_built"
+    },
+    "built=true,core=true": {
+      "model": "powah:reactor_built"
+    }
+  }
+}

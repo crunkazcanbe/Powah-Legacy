@@ -1,0 +1,12 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "powah:uraninite_block"
+    }
+  ],
+  "result": {
+    "item": "powah:uraninite",
+    "count": 9
+  }
+}

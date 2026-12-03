@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:coal",
+      "data": 32767
+    },
+    {
+      "item": "minecraft:coal",
+      "data": 32767
+    },
+    {
+      "item": "minecraft:clay_ball"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    }
+  ],
+  "result": {
+    "item": "powah:dielectric_paste",
+    "count": 16
+  }
+}

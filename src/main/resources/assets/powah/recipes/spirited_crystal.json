@@ -1,0 +1,12 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "powah:spirited_crystal_block"
+    }
+  ],
+  "result": {
+    "item": "powah:crystal_spirited",
+    "count": 9
+  }
+}

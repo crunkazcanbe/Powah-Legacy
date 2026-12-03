@@ -1,0 +1,29 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "oko",
+    "iri",
+    "oco"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:battery_spirited"
+    },
+    "i": {
+      "item": "powah:capacitor_nitro"
+    },
+    "k": {
+      "item": "powah:crystal_nitro"
+    },
+    "o": {
+      "item": "powah:dielectric_paste"
+    },
+    "r": {
+      "type": "forge:ore_dict",
+      "ore": "blockRedstone"
+    }
+  },
+  "result": {
+    "item": "powah:battery_nitro"
+  }
+}

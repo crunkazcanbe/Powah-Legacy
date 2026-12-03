@@ -1,0 +1,25 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "bnb",
+    "cdc",
+    "bnb"
+  ],
+  "key": {
+    "b": {
+      "item": "powah:crystal_niotic"
+    },
+    "c": {
+      "item": "powah:energy_cell_blazing"
+    },
+    "d": {
+      "item": "powah:dielectric_casing"
+    },
+    "n": {
+      "item": "powah:capacitor_niotic"
+    }
+  },
+  "result": {
+    "item": "powah:energy_cell_niotic"
+  }
+}

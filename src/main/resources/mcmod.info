@@ -1,0 +1,12 @@
+[{
+  "modid": "powah",
+  "name": "Powah Legacy",
+  "description": "Unofficial Forge 1.12.2 / Cleanroom port of Powah! (owmii, Technici4n): Forge Energy generators, cells, cables, wireless ender networks, energizing and a reactor. LGPL-3.0, see NOTICE.md.",
+  "version": "${version}",
+  "mcversion": "1.12.2",
+  "url": "https://github.com/Technici4n/Powah",
+  "authorList": ["owmii (Powah)", "Technici4n (Powah Rearchitected)", "Pride port: crunkazcanbe"],
+  "credits": "Powah! by owmii and Technici4n (LGPL-3.0). Textures by Cyn and SammySemicolon. Port made with AI (Claude Opus 5.5), directed by Josie.",
+  "logoFile": "",
+  "dependencies": []
+}]

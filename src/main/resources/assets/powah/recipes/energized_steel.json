@@ -1,0 +1,12 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "powah:energized_steel_block"
+    }
+  ],
+  "result": {
+    "item": "powah:steel_energized",
+    "count": 9
+  }
+}

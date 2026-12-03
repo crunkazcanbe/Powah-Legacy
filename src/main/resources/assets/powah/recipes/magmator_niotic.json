@@ -1,0 +1,25 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ggg",
+    "cdc",
+    "gfg"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:capacitor_niotic"
+    },
+    "d": {
+      "item": "powah:dielectric_casing"
+    },
+    "f": {
+      "item": "powah:magmator_blazing"
+    },
+    "g": {
+      "item": "powah:crystal_niotic"
+    }
+  },
+  "result": {
+    "item": "powah:magmator_niotic"
+  }
+}

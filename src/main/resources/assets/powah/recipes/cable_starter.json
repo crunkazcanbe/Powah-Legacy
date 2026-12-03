@@ -1,0 +1,24 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ddd",
+    "iti",
+    "ddd"
+  ],
+  "key": {
+    "d": {
+      "item": "powah:dielectric_rod_horizontal"
+    },
+    "i": {
+      "type": "forge:ore_dict",
+      "ore": "nuggetIron"
+    },
+    "t": {
+      "item": "powah:capacitor_basic_tiny"
+    }
+  },
+  "result": {
+    "item": "powah:energy_cable_starter",
+    "count": 12
+  }
+}

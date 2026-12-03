@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ulu",
+    "lcl",
+    "ulu"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:dielectric_casing"
+    },
+    "l": {
+      "item": "powah:capacitor_basic_tiny"
+    },
+    "u": {
+      "item": "powah:uraninite"
+    }
+  },
+  "result": {
+    "item": "powah:reactor_starter",
+    "count": 4
+  }
+}

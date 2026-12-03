@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ihi",
+    "v v",
+    "ihi"
+  ],
+  "key": {
+    "h": {
+      "item": "powah:dielectric_rod_horizontal"
+    },
+    "i": {
+      "type": "forge:ore_dict",
+      "ore": "ingotIron"
+    },
+    "v": {
+      "item": "powah:dielectric_rod"
+    }
+  },
+  "result": {
+    "item": "powah:dielectric_casing"
+  }
+}

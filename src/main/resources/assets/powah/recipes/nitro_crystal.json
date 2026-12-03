@@ -1,0 +1,12 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "powah:nitro_crystal_block"
+    }
+  ],
+  "result": {
+    "item": "powah:crystal_nitro",
+    "count": 9
+  }
+}

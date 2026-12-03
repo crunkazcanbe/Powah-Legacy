@@ -1,0 +1,14 @@
+blazing_crystal.json
+blazing_crystal_2.json
+charged_snowball.json
+dry_ice.json
+ender_core.json
+energized_steel.json
+niotic_crystal.json
+nitro_crystal.json
+spirited_crystal.json
+uraninite_from_ore.json
+uraninite_from_ore_dense.json
+uraninite_from_ore_poor.json
+uraninite_from_raw.json
+uraninite_from_uranium.json

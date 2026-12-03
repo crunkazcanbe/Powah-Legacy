@@ -1,0 +1,25 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ghg",
+    "cdc",
+    "ghg"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:energy_cell_basic"
+    },
+    "d": {
+      "item": "powah:dielectric_casing"
+    },
+    "g": {
+      "item": "powah:steel_energized"
+    },
+    "h": {
+      "item": "powah:capacitor_hardened"
+    }
+  },
+  "result": {
+    "item": "powah:energy_cell_hardened"
+  }
+}

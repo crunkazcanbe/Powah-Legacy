@@ -1,0 +1,26 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ppp",
+    "cdc",
+    "iii"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:capacitor_basic"
+    },
+    "d": {
+      "item": "powah:dielectric_casing"
+    },
+    "i": {
+      "type": "forge:ore_dict",
+      "ore": "ingotIron"
+    },
+    "p": {
+      "item": "powah:solar_panel_starter"
+    }
+  },
+  "result": {
+    "item": "powah:solar_panel_basic"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ddd",
+    "kck",
+    "ddd"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:capacitor_hardened"
+    },
+    "d": {
+      "item": "powah:dielectric_rod_horizontal"
+    },
+    "k": {
+      "item": "powah:steel_energized"
+    }
+  },
+  "result": {
+    "item": "powah:energy_cable_hardened",
+    "count": 12
+  }
+}

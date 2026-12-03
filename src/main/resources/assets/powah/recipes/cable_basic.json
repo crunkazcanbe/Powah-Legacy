@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ddd",
+    "tct",
+    "ddd"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:capacitor_basic"
+    },
+    "d": {
+      "item": "powah:dielectric_rod_horizontal"
+    },
+    "t": {
+      "item": "powah:energy_cable_starter"
+    }
+  },
+  "result": {
+    "item": "powah:energy_cable_basic",
+    "count": 6
+  }
+}

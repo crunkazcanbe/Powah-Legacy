@@ -1,0 +1,12 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "powah:niotic_crystal_block"
+    }
+  ],
+  "result": {
+    "item": "powah:crystal_niotic",
+    "count": 9
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "dld",
+    "lpl",
+    "dld"
+  ],
+  "key": {
+    "d": {
+      "item": "powah:dielectric_paste"
+    },
+    "l": {
+      "item": "minecraft:dye",
+      "data": 4
+    },
+    "p": {
+      "type": "forge:ore_dict",
+      "ore": "paneGlass"
+    }
+  },
+  "result": {
+    "item": "powah:photoelectric_pane"
+  }
+}

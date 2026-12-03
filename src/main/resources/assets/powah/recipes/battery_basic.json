@@ -1,0 +1,30 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "oko",
+    "iri",
+    "oco"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:battery_starter"
+    },
+    "i": {
+      "item": "powah:capacitor_basic_large"
+    },
+    "k": {
+      "type": "forge:ore_dict",
+      "ore": "ingotIron"
+    },
+    "o": {
+      "item": "powah:dielectric_paste"
+    },
+    "r": {
+      "type": "forge:ore_dict",
+      "ore": "blockRedstone"
+    }
+  },
+  "result": {
+    "item": "powah:battery_basic"
+  }
+}

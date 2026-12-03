@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "pbp",
+    "bcb",
+    "pbp"
+  ],
+  "key": {
+    "b": {
+      "item": "powah:crystal_blazing"
+    },
+    "c": {
+      "item": "powah:capacitor_basic_large"
+    },
+    "p": {
+      "item": "powah:dielectric_paste"
+    }
+  },
+  "result": {
+    "item": "powah:capacitor_blazing",
+    "count": 2
+  }
+}

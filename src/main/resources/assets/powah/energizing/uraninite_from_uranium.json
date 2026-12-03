@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "ingotUranium"
+    }
+  ],
+  "energy": 30000,
+  "result": {
+    "item": "powah:uraninite"
+  }
+}

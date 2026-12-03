@@ -1,0 +1,25 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    " p ",
+    "ici",
+    " r "
+  ],
+  "key": {
+    "c": {
+      "item": "powah:dielectric_casing"
+    },
+    "i": {
+      "item": "powah:capacitor_basic_tiny"
+    },
+    "p": {
+      "item": "powah:player_aerial_pearl"
+    },
+    "r": {
+      "item": "powah:dielectric_rod"
+    }
+  },
+  "result": {
+    "item": "powah:player_transmitter_starter"
+  }
+}

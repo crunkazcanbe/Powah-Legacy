@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "oreUraninite"
+    }
+  ],
+  "energy": 50000,
+  "result": {
+    "item": "powah:uraninite",
+    "count": 5
+  }
+}

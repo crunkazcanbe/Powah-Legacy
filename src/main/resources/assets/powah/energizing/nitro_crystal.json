@@ -1,0 +1,23 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "blockRedstone"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "blockRedstone"
+    },
+    {
+      "item": "powah:blazing_crystal_block"
+    }
+  ],
+  "energy": 20000000,
+  "result": {
+    "item": "powah:crystal_nitro",
+    "count": 16
+  }
+}

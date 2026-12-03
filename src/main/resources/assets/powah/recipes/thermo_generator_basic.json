@@ -1,0 +1,32 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "eie",
+    "cdc",
+    "ptp"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:capacitor_basic"
+    },
+    "d": {
+      "item": "powah:dielectric_casing"
+    },
+    "e": {
+      "item": "powah:dielectric_paste"
+    },
+    "i": {
+      "type": "forge:ore_dict",
+      "ore": "ingotIron"
+    },
+    "p": {
+      "item": "powah:thermoelectric_plate"
+    },
+    "t": {
+      "item": "powah:thermo_generator_starter"
+    }
+  },
+  "result": {
+    "item": "powah:thermo_generator_basic"
+  }
+}

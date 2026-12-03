@@ -1,0 +1,25 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ppp",
+    "cdc",
+    "ggg"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:capacitor_hardened"
+    },
+    "d": {
+      "item": "powah:dielectric_casing"
+    },
+    "g": {
+      "item": "powah:steel_energized"
+    },
+    "p": {
+      "item": "powah:solar_panel_basic"
+    }
+  },
+  "result": {
+    "item": "powah:solar_panel_hardened"
+  }
+}

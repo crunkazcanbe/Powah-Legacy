@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "rlr",
+    "lul",
+    "rlr"
+  ],
+  "key": {
+    "l": {
+      "item": "powah:capacitor_blazing"
+    },
+    "r": {
+      "item": "powah:reactor_hardened"
+    },
+    "u": {
+      "item": "powah:uraninite"
+    }
+  },
+  "result": {
+    "item": "powah:reactor_blazing",
+    "count": 4
+  }
+}

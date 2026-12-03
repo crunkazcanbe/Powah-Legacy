@@ -1,0 +1,22 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "br",
+    "rf"
+  ],
+  "key": {
+    "b": {
+      "item": "powah:blank_card"
+    },
+    "f": {
+      "item": "minecraft:rotten_flesh"
+    },
+    "r": {
+      "type": "forge:ore_dict",
+      "ore": "dustRedstone"
+    }
+  },
+  "result": {
+    "item": "powah:binding_card"
+  }
+}

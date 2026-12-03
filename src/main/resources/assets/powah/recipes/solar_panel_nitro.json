@@ -1,0 +1,25 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ppp",
+    "cdc",
+    "eee"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:capacitor_nitro"
+    },
+    "d": {
+      "item": "powah:dielectric_casing"
+    },
+    "e": {
+      "item": "powah:crystal_nitro"
+    },
+    "p": {
+      "item": "powah:solar_panel_spirited"
+    }
+  },
+  "result": {
+    "item": "powah:solar_panel_nitro"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ggg",
+    "cdc",
+    "gfg"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:capacitor_nitro"
+    },
+    "d": {
+      "item": "powah:dielectric_casing"
+    },
+    "f": {
+      "item": "powah:furnator_spirited"
+    },
+    "g": {
+      "item": "powah:crystal_nitro"
+    }
+  },
+  "result": {
+    "item": "powah:furnator_nitro"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "item": "powah:uraninite_raw"
+    }
+  ],
+  "energy": 2000,
+  "result": {
+    "item": "powah:uraninite",
+    "count": 2
+  }
+}

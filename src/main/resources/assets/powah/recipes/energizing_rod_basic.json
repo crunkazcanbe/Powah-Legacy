@@ -1,0 +1,26 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    " q ",
+    "bcb",
+    " h "
+  ],
+  "key": {
+    "b": {
+      "item": "powah:capacitor_basic"
+    },
+    "c": {
+      "item": "powah:dielectric_casing"
+    },
+    "h": {
+      "item": "powah:energizing_rod_starter"
+    },
+    "q": {
+      "type": "forge:ore_dict",
+      "ore": "blockQuartz"
+    }
+  },
+  "result": {
+    "item": "powah:energizing_rod_basic"
+  }
+}

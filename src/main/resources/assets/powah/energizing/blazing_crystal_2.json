@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:blaze_rod"
+    }
+  ],
+  "energy": 120000,
+  "result": {
+    "item": "powah:crystal_blazing"
+  }
+}

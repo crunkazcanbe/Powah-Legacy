@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "gemEmerald"
+    }
+  ],
+  "energy": 1000000,
+  "result": {
+    "item": "powah:crystal_spirited"
+  }
+}

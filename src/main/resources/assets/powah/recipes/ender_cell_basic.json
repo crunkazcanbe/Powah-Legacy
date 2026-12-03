@@ -1,0 +1,24 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "oio",
+    "ici",
+    "oio"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:ender_core"
+    },
+    "i": {
+      "type": "forge:ore_dict",
+      "ore": "ingotIron"
+    },
+    "o": {
+      "type": "forge:ore_dict",
+      "ore": "obsidian"
+    }
+  },
+  "result": {
+    "item": "powah:ender_cell_basic"
+  }
+}

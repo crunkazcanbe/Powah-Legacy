@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ddd",
+    "tct",
+    "ddd"
+  ],
+  "key": {
+    "c": {
+      "item": "powah:capacitor_blazing"
+    },
+    "d": {
+      "item": "powah:dielectric_rod_horizontal"
+    },
+    "t": {
+      "item": "powah:energy_cable_hardened"
+    }
+  },
+  "result": {
+    "item": "powah:energy_cable_blazing",
+    "count": 6
+  }
+}
