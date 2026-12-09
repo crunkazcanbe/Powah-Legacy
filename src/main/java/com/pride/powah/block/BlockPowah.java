@@ -247,17 +247,18 @@ public class BlockPowah extends Block {
 
     @Override
     public void harvestBlock(World w, EntityPlayer p, BlockPos pos, IBlockState s, @Nullable TileEntity te, ItemStack tool) {
+        if (kind == Kind.PLAYER_TRANSMITTER && s.getValue(TOP)) { // breaking the top half drops the transmitter once
+            TileEntity below = w.getTileEntity(pos.down());
+            if (!w.isRemote && below instanceof TilePowah) spawnAsEntity(w, pos, ((TilePowah) below).storeToStack(new ItemStack(this)));
+        }
         super.harvestBlock(w, p, pos, s, te, tool);
         w.setBlockToAir(pos);
     }
 
     @Override
     public void getDrops(NonNullList<ItemStack> drops, IBlockAccess w, BlockPos pos, IBlockState s, int fortune) {
-        if (kind == Kind.PLAYER_TRANSMITTER && s.getValue(TOP)) { // Powah: breaking either half drops the transmitter
-            TileEntity below = w.getTileEntity(pos.down());
-            if (below instanceof TilePowah) drops.add(((TilePowah) below).storeToStack(new ItemStack(this)));
-            return;
-        }
+        // top half never drops by itself (upstream #290 dupe: explosions dropped both halves); harvestBlock drops for it
+        if (kind == Kind.PLAYER_TRANSMITTER && s.getValue(TOP)) return;
         if (kind == Kind.REACTOR) return; // the multiblock drops all 36 blocks itself (Builder.demolish)
         TileEntity te = w.getTileEntity(pos);
         drops.add(te instanceof TilePowah ? ((TilePowah) te).storeToStack(new ItemStack(this)) : new ItemStack(this));

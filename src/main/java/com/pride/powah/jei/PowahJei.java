@@ -133,7 +133,9 @@ public class PowahJei implements IModPlugin {
         @Override
         public void drawExtras(Minecraft mc) {
             for (int i = 0; i < 6; i++) slot.draw(mc, 4 + (i % 3) * 18, 4 + (i / 3) * 18);
-            mc.fontRenderer.drawString("→", 70, 14, 0x444444);
+            // arrow (shaft + head): the font has no '→' glyph, it drew as a dot
+            net.minecraft.client.gui.Gui.drawRect(62, 17, 80, 20, 0xFF8B8B8B);
+            for (int i = 0; i < 6; i++) net.minecraft.client.gui.Gui.drawRect(80 + i, 13 + i, 81 + i, 24 - i, 0xFF8B8B8B);
             slot.draw(mc, 90, 9);
         }
 

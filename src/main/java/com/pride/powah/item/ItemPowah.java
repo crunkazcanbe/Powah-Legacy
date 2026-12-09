@@ -43,9 +43,14 @@ public class ItemPowah extends Item {
         if (give == null) return false;
         if (!p.world.isRemote) {
             ItemStack held = p.getHeldItem(hand);
-            if (!p.capabilities.isCreativeMode) held.shrink(1);
             ItemStack g = new ItemStack(give);
-            if (!p.inventory.addItemStackToInventory(g)) p.dropItem(g, false);
+            // last one in hand: swap it. (shrinking to 0 made vanilla's interactOn clear the hand AFTER we had put
+            // the new item into that same freed slot, so the player aerial pearl / lens of ender vanished)
+            if (!p.capabilities.isCreativeMode && held.getCount() == 1) p.setHeldItem(hand, g);
+            else {
+                if (!p.capabilities.isCreativeMode) held.shrink(1);
+                if (!p.inventory.addItemStackToInventory(g)) p.dropItem(g, false);
+            }
             t.playSound(zombie ? SoundEvents.ENTITY_ZOMBIE_DEATH : SoundEvents.ENTITY_ENDERMEN_DEATH, 0.5F, 1.0F);
             t.setDead();
         }

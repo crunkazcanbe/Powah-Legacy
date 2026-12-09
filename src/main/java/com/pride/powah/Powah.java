@@ -29,7 +29,7 @@ import java.io.File;
 @Mod(modid = Powah.MODID, name = "Powah Legacy", version = Powah.VERSION, dependencies = "after:jei", acceptedMinecraftVersions = "[1.12.2]")
 @Mod.EventBusSubscriber(modid = Powah.MODID)
 public class Powah {
-    public static final String MODID = "powah", VERSION = "0.1.0";
+    public static final String MODID = "powah", VERSION = "0.2.0";
     public static final Logger LOG = LogManager.getLogger("Powah");
 
     @Mod.Instance(MODID)

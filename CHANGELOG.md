@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 - 2026-12-09
+
+**Powah Legacy 0.2.0 (PREVIEW)** — unofficial 1.12.2 port of Powah! (Rearchitected) by Technici4n and contributors.
+
+- Completion pass: more of modern Powah's content and behaviour.
+- The JEI energizing page draws a proper arrow.
+
+PREVIEW — expect bugs, please report them in Issues. Made with AI (Claude Opus 5.5), directed by Josie.
+
 ## 0.1.0 - 2026-12-03
 
 First public **PREVIEW** of Powah Legacy — an unofficial port of Powah! to Minecraft 1.12.2 (Forge / Cleanroom).
